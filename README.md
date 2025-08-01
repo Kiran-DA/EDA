@@ -64,8 +64,6 @@ Key Insights
 
 Visualizations
 
-    Outlier Detection (IQR Method)
-
     Funding Amounts by Industry Vertical (Bar chart)
 
     Funding Amounts by City Location (Pie chart with legend on the left)
